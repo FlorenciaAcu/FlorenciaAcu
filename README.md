@@ -15,4 +15,4 @@ Figma · React · Next.js · TypeScript · Tailwind CSS · WordPress · Vercel �
 
 ## Dónde encontrarme
 
-[Portfolio](https://www.florenciaux.com) · [Consultoría y desarrollo web](https://www.florenciaacuna.com) · [LinkedIn](https://www.linkedin.com/in/florencia-acuna-ux/) · [Medium](https://medium.com/@florenciaacuna)
+[Portfolio](https://www.florenciaux.com) · [Consultoría y desarrollo web](https://www.florenciaacuna.com) · [LinkedIn](https://www.linkedin.com/in/florencia-acuna-ux/) · [Medium](https://medium.com/@florenciaacuna) · [Instagram](https://www.instagram.com/madebyflors/)
