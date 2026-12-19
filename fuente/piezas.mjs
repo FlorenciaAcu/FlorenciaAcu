@@ -36,7 +36,7 @@ const icMcp = (t) => `<svg width="48" height="48" viewBox="0 0 28 28"><rect widt
 const icFloe = () => `<svg width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#0a0a0a"/><rect x="9" y="9" width="13" height="13" fill="#fff3a6"/><rect x="26" y="9" width="13" height="13" fill="#ffd6e3"/><rect x="9" y="26" width="13" height="13" fill="#d3f3fa"/><circle cx="32.5" cy="32.5" r="6.5" fill="#ff006e"/></svg>`;
 
 const tarjeta = (t, { num, ojo, titulo, texto, icono }) => `<!doctype html><html><head><meta charset="utf-8">${fuentes}<style>${base(t)}
-#p{width:620px;height:250px;padding:10px}
+html,body{background:transparent!important}#p{width:620px;height:250px;padding:10px}
 .c{height:100%;background:${t.card};border:1px solid ${t.line};border-radius:24px;padding:32px 34px;position:relative;box-shadow:0 1px 2px rgba(10,10,10,.04),0 8px 24px rgba(10,10,10,.06)}
 .top{display:flex;align-items:center;gap:16px}
 .ojo{font:500 12px Manrope;letter-spacing:.08em;text-transform:uppercase;color:${t.accent}}
