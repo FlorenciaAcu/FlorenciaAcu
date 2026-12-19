@@ -7,8 +7,8 @@ Además de diseñar, construyo: acá están las herramientas y los sistemas que 
 ## Proyectos
 
 <p>
-<a href="https://github.com/FlorenciaAcu/datosgobar-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-oscuro.png"><img src="assets/mcp-claro.png" alt="datosgobar-mcp: los datos abiertos del Estado argentino en Claude, ChatGPT y otros asistentes, con la fuente de cada número" width="49%"></picture></a>
-<a href="https://github.com/FlorenciaAcu/floe-ecosystem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/floe-oscuro.png"><img src="assets/floe-claro.png" alt="Floe Ecosystem: mi sistema de diseño, documentado en un DESIGN.md listo para usar con IA" width="49%"></picture></a>
+<a href="https://github.com/FlorenciaAcu/datosgobar-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-oscuro.png?v=2"><img src="assets/mcp-claro.png?v=2" alt="datosgobar-mcp: los datos abiertos del Estado argentino en Claude, ChatGPT y otros asistentes, con la fuente de cada número" width="49%"></picture></a>
+<a href="https://github.com/FlorenciaAcu/floe-ecosystem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/floe-oscuro.png?v=2"><img src="assets/floe-claro.png?v=2" alt="Floe Ecosystem: mi sistema de diseño, documentado en un DESIGN.md listo para usar con IA" width="49%"></picture></a>
 </p>
 
 El conector se usa desde [florenciaux.com/mcp-datosgobar](https://www.florenciaux.com/mcp-datosgobar).
