@@ -1,4 +1,4 @@
-# Florencia Acuña
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/encabezado-oscuro.png"><img src="assets/encabezado-claro.png" alt="Florencia Acuña, Product Designer: productos digitales y MVPs, sistemas de diseño e IA aplicada al producto" width="100%"></picture>
 
 Product Designer. Diseño productos digitales, plataformas y MVPs, con prototipado funcional e IA aplicada al producto. Trabajo de forma remota con equipos y clientes de distintos países.
 
@@ -6,8 +6,12 @@ Además de diseñar, construyo: acá están las herramientas y los sistemas que 
 
 ## Proyectos
 
-- **[datosgobar-mcp](https://github.com/FlorenciaAcu/datosgobar-mcp)**: conector MCP para consultar los datos abiertos del Estado argentino desde Claude, ChatGPT y otros asistentes, con la fuente de cada número. TypeScript y Cloudflare Workers. [Cómo usarlo](https://www.florenciaux.com/mcp-datosgobar)
-- **[floe-ecosystem](https://github.com/FlorenciaAcu/floe-ecosystem)**: mi sistema de diseño, listo para usar con IA (DESIGN.md).
+<p>
+<a href="https://github.com/FlorenciaAcu/datosgobar-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-oscuro.png"><img src="assets/mcp-claro.png" alt="datosgobar-mcp: los datos abiertos del Estado argentino en Claude, ChatGPT y otros asistentes, con la fuente de cada número" width="49%"></picture></a>
+<a href="https://github.com/FlorenciaAcu/floe-ecosystem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/floe-oscuro.png"><img src="assets/floe-claro.png" alt="Floe Ecosystem: mi sistema de diseño, documentado en un DESIGN.md listo para usar con IA" width="49%"></picture></a>
+</p>
+
+El conector se usa desde [florenciaux.com/mcp-datosgobar](https://www.florenciaux.com/mcp-datosgobar).
 
 ## Con qué trabajo
 
